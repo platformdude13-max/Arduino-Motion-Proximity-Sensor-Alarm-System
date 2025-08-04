@@ -1,0 +1,33 @@
+Motion/Proximity Sensor Alarm System
+A simple and effective motion/proximity detection system that triggers an alarm when movement or presence is detected.
+
+Features:
+Detects motion or nearby presence using a proximity or PIR (Passive Infrared) sensor
+Activates a buzzer or other alert mechanism upon detection
+Optionally triggers an LED or visual signal
+Logs events or notifies user (optional with the serial monitor)
+
+
+Components:
+Hardware Version (e.g., using Arduino):
+Arduino Uno or compatible microcontroller
+PIR Motion Sensor or Ultrasonic Proximity Sensor
+Buzzer
+LEDs (optional for visual alerts)
+Jumper wires & breadboard
+Power supply
+
+Software Version:
+Python (if using Raspberry Pi or PC with sensor interface)
+GPIO libraries
+
+Setup & Installation:
+For Arduino:
+Connect components according to the schematic.
+Upload the sketch via Arduino IDE.
+Power the Arduino board.
+
+For Raspberry Pi:
+Connect sensors and buzzer to GPIO pins.
+Install Python and GPIO libraries:
+
